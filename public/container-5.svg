@@ -1,0 +1,22 @@
+<svg width="302" height="48" viewBox="0 0 302 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_63_1689)">
+<rect width="48" height="48" rx="12" fill="#FF2D2D"/>
+<g filter="url(#filter0_f_63_1689)">
+<ellipse cx="41.5" cy="38.5" rx="20.5" ry="19.5" fill="white"/>
+</g>
+<path d="M10 10V34.8889C10 35.714 10.3278 36.5053 10.9112 37.0888C11.4947 37.6722 12.286 38 13.1111 38H38" stroke="white" stroke-width="3.11111" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M33.3333 31.7778V19.3334" stroke="white" stroke-width="3.11111" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25.5555 31.7777V13.1111" stroke="white" stroke-width="3.11111" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17.7778 31.7778V27.1111" stroke="white" stroke-width="3.11111" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<filter id="filter0_f_63_1689" x="-3" y="-5" width="89" height="87" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="12" result="effect1_foregroundBlur_63_1689"/>
+</filter>
+<clipPath id="clip0_63_1689">
+<rect width="48" height="48" rx="12" fill="white"/>
+</clipPath>
+</defs>
+</svg>

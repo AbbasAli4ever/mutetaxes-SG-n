@@ -1,0 +1,26 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_110_286)">
+<rect width="48" height="48" rx="12" fill="#1635FF"/>
+<g filter="url(#filter0_f_110_286)">
+<ellipse cx="41.5" cy="38.5" rx="20.5" ry="19.5" fill="white" fill-opacity="0.62"/>
+</g>
+<mask id="mask0_110_286" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="10" y="10" width="28" height="28">
+<path d="M10 10.0001H37.9999V38H10V10.0001Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_110_286)">
+<path d="M16.9958 25.089L22.2489 32.0926C22.648 32.6245 23.2838 32.9688 24 32.9688C24.7162 32.9688 25.352 32.6245 25.751 32.0926L31.0041 25.089C32.1004 23.6274 32.7499 21.8114 32.7499 19.8438C32.7499 15.0113 28.8325 11.0938 24 11.0938C19.1675 11.0938 15.25 15.0113 15.25 19.8438C15.25 21.8114 15.8996 23.6274 16.9958 25.089Z" stroke="white" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26.1875 19.8438C26.1875 21.0519 25.2081 22.0312 24 22.0312C22.7919 22.0312 21.8125 21.0519 21.8125 19.8438C21.8125 18.6357 22.7919 17.6563 24 17.6563C25.2081 17.6563 26.1875 18.6357 26.1875 19.8438Z" stroke="white" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.625 36.9062H28.375" stroke="white" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_110_286" x="-3" y="-5" width="89" height="87" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="12" result="effect1_foregroundBlur_110_286"/>
+</filter>
+<clipPath id="clip0_110_286">
+<rect width="48" height="48" rx="12" fill="white"/>
+</clipPath>
+</defs>
+</svg>

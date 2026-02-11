@@ -1,0 +1,29 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_110_240)">
+<rect width="48" height="48" rx="12" fill="#1635FF"/>
+<g filter="url(#filter0_f_110_240)">
+<ellipse cx="41.5" cy="38.5" rx="20.5" ry="19.5" fill="white" fill-opacity="0.62"/>
+</g>
+<g clip-path="url(#clip1_110_240)">
+<mask id="mask0_110_240" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="10" y="10" width="28" height="28">
+<path d="M10 10H38V38H10V10Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_110_240)">
+<path d="M14.6666 23.4166V28.0833C14.6666 29.0516 15.4483 29.8333 16.4166 29.8333C17.385 29.8333 18.1666 29.0516 18.1666 28.0833V23.4166C18.1666 22.4483 17.385 21.6666 16.4166 21.6666C15.4483 21.6666 14.6666 22.4483 14.6666 23.4166ZM21.6666 23.4166V28.0833C21.6666 29.0516 22.4483 29.8333 23.4166 29.8333C24.385 29.8333 25.1666 29.0516 25.1666 28.0833V23.4166C25.1666 22.4483 24.385 21.6666 23.4166 21.6666C22.4483 21.6666 21.6666 22.4483 21.6666 23.4166ZM14.0833 35.6666H32.75C33.7183 35.6666 34.5 34.885 34.5 33.9166C34.5 32.9483 33.7183 32.1666 32.75 32.1666H14.0833C13.115 32.1666 12.3333 32.9483 12.3333 33.9166C12.3333 34.885 13.115 35.6666 14.0833 35.6666ZM28.6666 23.4166V28.0833C28.6666 29.0516 29.4483 29.8333 30.4166 29.8333C31.385 29.8333 32.1666 29.0516 32.1666 28.0833V23.4166C32.1666 22.4483 31.385 21.6666 30.4166 21.6666C29.4483 21.6666 28.6666 22.4483 28.6666 23.4166ZM22.3316 11.7383L13.115 16.5916C12.6366 16.8366 12.3333 17.3383 12.3333 17.875C12.3333 18.68 12.9866 19.3333 13.7916 19.3333H33.0533C33.8466 19.3333 34.5 18.68 34.5 17.875C34.5 17.3383 34.1966 16.8366 33.7183 16.5916L24.5016 11.7383C23.825 11.3766 23.0083 11.3766 22.3316 11.7383Z" fill="white"/>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_110_240" x="-3" y="-5" width="89" height="87" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="12" result="effect1_foregroundBlur_110_240"/>
+</filter>
+<clipPath id="clip0_110_240">
+<rect width="48" height="48" rx="12" fill="white"/>
+</clipPath>
+<clipPath id="clip1_110_240">
+<rect width="28" height="28" fill="white" transform="translate(10 10)"/>
+</clipPath>
+</defs>
+</svg>
