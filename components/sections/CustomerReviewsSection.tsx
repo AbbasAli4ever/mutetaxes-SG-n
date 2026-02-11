@@ -51,28 +51,40 @@ For non-residents. Foreigners without a Singpass will need to use a registered f
   },
   {
     id: "item-2",
-    question: "What documents do I need to prepare?",
-    answer: "",
+    question: "What services does MuteTaxes provide?",
+    answer:
+      "MuteTaxes offers complete business solutions in Singapore, including company incorporation, corporate secretarial services, accounting & tax compliance, foreigner incorporation, business banking assistance, and registered address services.",
   },
   {
     id: "item-3",
-    question: "How do I check if a company is incorporated in Singapore?",
-    answer: "",
+    question: "How long does it take to incorporate a company in Singapore?",
+    answer:
+      "Company incorporation is typically completed within 1–3 working days after all required documents are submitted and approved. We handle the full ACRA filing process on your behalf.",
   },
   {
     id: "item-4",
-    question: "How can I get my company name approved?",
-    answer: "",
+    question: "Do I need a local director to register a Singapore company?",
+    answer:
+      "Yes. Singapore law requires at least one locally resident director. If you do not have one, we can provide a nominee director service as part of our foreigner incorporation package.",
   },
   {
     id: "item-5",
-    question: "How much share capital do I need?",
-    answer: "",
+    question: "What is ACRA and why is it important?",
+    answer:
+      "ACRA (Accounting and Corporate Regulatory Authority) is the regulatory body for businesses in Singapore. All companies must register and file annual returns with ACRA. We manage all ACRA compliance requirements for you.",
   },
   {
     id: "item-6",
-    question: "How many shareholders do I need?",
-    answer: "",
+    question: "How does your 4-step incorporation process work?",
+    answer: `Step 1: Choose Your Package
+Select the plan that fits your business needs.
+Step 2: Submit Documents
+Upload your documents through our secure portal.
+Step 3: We Handle ACRA
+We file your incorporation and manage government requirements.
+Step 4: Start Trading
+Receive your incorporation documents, open your bank account, and begin operations.
+`,
   },
 ];
 

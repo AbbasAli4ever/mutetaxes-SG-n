@@ -192,7 +192,7 @@ export const ServiceJourneySection = () => {
           <div
             onClick={() =>
               window.open(
-                "https://wa.me/message/MMOEESSXPQVZE1",
+                "https://api.whatsapp.com/send?phone=447848102776",
                 "_blank",
                 "noopener,noreferrer",
               )

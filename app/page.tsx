@@ -286,7 +286,7 @@ export default function Home() {
       <FooterSection />
       <div className="fixed bottom-6 right-8 z-50 animate-whatsappGlow rounded-full cursor-pointer">
         <a
-          href="https://wa.me/message/MMOEESSXPQVZE1"
+          href="https://api.whatsapp.com/send?phone=447848102776"
           target="_blank"
           rel="noopener noreferrer"
         >
