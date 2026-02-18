@@ -88,12 +88,12 @@ export default function Home() {
     <div className="bg-[#d5daff] w-full min-h-screen relative">
       {/* <NavBarSection/> */}
       <header className="fixed top-4 left-1/2 -translate-x-1/2 md:top-6 xl:top-[29px] w-[calc(100%-2rem)] sm:w-[calc(100%-4rem)] md:w-[calc(100%-6rem)] max-w-[1200px] bg-[#ffffff21] rounded-[7px] border border-solid border-[#447dff36] shadow-[0px_16px_44px_#00000017] backdrop-blur-[20px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(20px)_brightness(100%)] z-50">
-        <div className="flex items-center justify-between gap-2 sm:gap-4 md:gap-8 px-3 sm:px-4 md:px-5 xl:pl-5 xl:pr-2.5 py-2">
+        <div className="flex items-center justify-between gap-2 sm:gap-4 md:gap-8 px-3 sm:px-4 md:px-5 xl:pl-5 xl:pr-2.5 py-2 min-h-[56px] md:min-h-[66px]">
           <Image
             src={isPastHero ? "/logo-black.svg" : "/logo.svg"}
             alt="Logo"
-            height={1}
-            width={1}
+          height={40}
+            width={162}
             className="relative w-[100px] sm:w-[120px] md:w-[140px] xl:w-[162.05px] h-auto flex-shrink-0"
           />
 
@@ -101,7 +101,7 @@ export default function Home() {
             {/* Desktop: Book a Meeting Button */}
             <Button
               onClick={() => setIsCalendlyOpen(true)}
-              className="border border-white hidden md:flex items-center h-[50px] justify-center gap-1 sm:gap-1.5 md:gap-2.5 xl:gap-2.5 px-2 md:px-[9px] xl:px-[9px] py-1.5 relative rounded-lg bg-[linear-gradient(139deg,rgba(69,125,255,1)_0%,rgba(22,53,255,1)_100%)] hover:opacity-90 flex-shrink-0"
+              className="hidden md:flex items-center h-[50px] justify-center gap-1 sm:gap-1.5 md:gap-2.5 xl:gap-2.5 px-2 md:px-[9px] xl:px-[9px] py-1.5 relative rounded-lg bg-[linear-gradient(139deg,rgba(69,125,255,1)_0%,rgba(22,53,255,1)_100%)] hover:opacity-90 flex-shrink-0"
             >
               <img
                 className="relative w-[24px] h-[24px] sm:w-[28px] sm:h-[28px] md:w-[32px] md:h-[32px] xl:w-[37px] xl:h-[37px] rounded-lg"
